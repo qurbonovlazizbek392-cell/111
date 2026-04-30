@@ -1,0 +1,802 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:#f3f3f3;
+}
+
+.big-container{
+    width: 100%;
+    height: auto;
+    margin-top: 70px;
+}
+
+.ivax{
+    width: 100%;
+    height: 60px ;
+    border: 1px solid rgb(148, 144, 144);
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 247, 255, 0.075);
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0px 0px 15px;
+    display: flex;
+}
+
+.ivax-text{
+    width: 10%;
+    font-size: 30px;
+    margin-left: 50px;
+    margin-top: 10px;
+    color: #2A524C;
+}
+
+.but-now{
+    width: 80%;
+    height: 100%;
+    margin-left: 100px ;
+
+}
+
+.but-1{
+    width: 10%;
+    border: 1px solid;
+    height: 70%;
+    background: none;
+    color: rgb(148, 144, 144) ;
+    font-size: 18px;
+    margin-left: 250px;
+    margin-top: 10px;
+    border-radius: 15px;
+    border-color: rgb(148, 144, 144);
+    transition: 0.2s;
+}
+
+.but-1:hover{
+    font-size: 20px;
+    background:white ;
+    border: none;
+    color: black;
+}
+
+.but-2{
+    width: 10%;
+    border: 1px solid;
+    height: 70%;
+    background: none;
+    color: rgb(148, 144, 144) ;
+    font-size: 18px;
+    margin-left: 20px;
+    margin-top: 10px;
+    border-radius: 15px;
+    border-color: rgb(148, 144, 144);
+    transition: 0.2s;
+}
+
+.but-2:hover{
+    font-size: 20px;
+    background:white ;
+    border: none;
+    color: black;
+}
+
+.but-3{
+    width: 15%;
+    border: 1px solid;
+    height: 70%;
+    background: none;
+    color: rgb(148, 144, 144) ;
+    font-size: 18px;
+    margin-left: 20px;
+    margin-top: 10px;
+    border-radius: 15px;
+    border-color: rgb(148, 144, 144);
+    transition: 0.2s;
+}
+
+.but-3:hover{
+    font-size: 20px;
+    background:white ;
+    border: none;
+    color: black;
+}
+#icon{
+    color:  rgb(148, 144, 144);
+    font-size: 18px;
+    margin-left: 80px;
+    transition: 0.2s;
+}
+
+#icon:hover{
+    color: black;
+    font-size: 22px;
+}
+
+#icon-1{
+    color:  rgb(148, 144, 144);
+    font-size: 18px;
+    margin-left: 30px;
+    transition: 0.2s;
+}
+
+#icon-1:hover{
+    color: black;
+    font-size: 22px;
+}
+
+.container{
+    width: 100%;
+    height: 400px;
+    display: flex;
+}
+
+.big-text{
+    width: 40%;
+    height: 400px;
+    margin-left: 100px;
+}
+
+.text1{
+    font-size: 80px;
+    color:  #2A524C ;
+}
+
+.text2{
+    font-size: 80px;
+    color:  #2A524C ;
+}
+
+.big-textgold{
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+}
+
+.text3{
+    font-size: 80px;
+    color:  #2A524C ;
+    margin-left: 90px;
+   
+}
+
+.text4{
+    font-size: 80px;
+    color:  #F2C94C ;
+    margin-left: 25px;
+   
+}
+
+.btn{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 15px;
+    background-color: #F2C94C;
+    color: white;
+    margin-top: 15px;
+    margin-left: 270px;
+}
+
+.btn2{
+    width: 100px;
+    height: 20px;
+    border-radius: 50px;
+    background-color: white;
+    border: 1px solid white;
+}
+
+.images{
+    width: 25%;
+    height: 400px ;
+    position: relative;
+    margin-left: 150px;
+ 
+}
+
+.lamp{
+    width: 100%;
+    height: 100%;
+}
+
+.radius{
+    width: 200px;
+    height: 100px;
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, -50%);    
+}
+
+.container-2{
+    width: 100%;
+    height: 200px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.raqamlar{
+    width: 85%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+
+}
+.N1{
+    width: 22%;
+    height: 100%;
+    border: 1px solid rgb(148, 144, 144);
+    border-radius: 25px;
+    background-color: rgba(228, 226, 226, 0.849);
+    box-shadow: 4px 10px 12px rgb(148, 144, 144);
+    transition: 0.2s;
+}
+
+.N1:hover{
+    margin-top: 10px;
+}
+
+.n1-h1{
+    font-size: 110px;
+    color: #2A524C;
+    margin-left: 5px;
+}
+
+.n1-p{
+    color: #2A524C;
+    font-size: 25px;
+    margin-left: 5px;
+}
+
+.we-text{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.we-h1{
+    color: #2A524C;
+    font-size: 50px;
+}
+
+.we-h2{
+    margin-left: 10px;
+    color: #F2C94C;
+    font-size: 50px;
+}
+
+.container-3{
+    width: 100%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+}
+ 
+.cont-card{
+    width: 85%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+#card-1{
+    width: 32%;
+    height: 100%;
+    display: block;
+}
+
+#card-2{
+    width: 32%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#card-3{
+    width: 32%;
+    height: 100%;
+}
+
+.img-objeck{
+    width: 90%;
+    height: 100%;
+}
+
+#text-1{
+    width: 60%;
+    height: 45%;
+    border: 1px solid rgb(153, 151, 151);
+    margin-left: 100px;
+    border-radius: 20px;
+    
+}
+
+#text-2{
+    width: 60%;
+    height: 45%;
+    border: 1px solid rgb(153, 151, 151);
+    margin-top: 45px;
+    margin-left: 100px;
+    border-radius: 20px;
+}
+
+#text-3{
+    width: 60%;
+    height: 45%;
+    border: 1px solid rgb(153, 151, 151);
+    margin-left: 45px;
+    border-radius: 20px;
+    
+}
+
+#text-4{
+    width: 60%;
+    height: 45%;
+    border: 1px solid rgb(153, 151, 151);
+    margin-top: 45px;
+    margin-left: 45px;
+    border-radius: 20px;
+}
+
+.icon-1{
+    width: 80%;
+    height: 20%;
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: rgb(179, 179, 179);
+    
+}
+
+.fa-solid{
+    font-size: 22px;
+    color: #f1b605;
+    margin-top: 10px;
+}
+.icon-2{
+    width: 80%;
+    height: 15%;
+    font-size: 15px;
+    margin-left: 20px;
+    color: #2A524C;
+       
+}
+
+.icon-3{
+    width: 80%;
+    height: 12%;
+    margin-left: 20px;
+    color:#f1b605;
+    display: flex;
+}
+
+.icon-p{
+    color: #2A524C;
+    margin-left: 5px;
+}
+
+.text-promise{
+    width: 100%;
+    height: auto;
+}
+
+.textprom{
+    width: 85%;
+    height: 60px;
+    margin-left: 110px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.we-promise{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.we-promise h1{
+    margin-left: 15px;
+    font-size: 50px;
+
+}
+.card-text-dedline{
+    width: 80%;
+    height: 80px;
+    margin-top: 50px;
+    margin-left: 50px;
+    display: flex;
+}
+
+.card-15{
+    width: 20%;
+    height: 50px;
+    margin-left: 110px;
+    border-radius: 15px;
+    background-color: #2A524C;
+    box-shadow: 4px 4px 10px  rgb(88, 87, 87);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    font-size: 16px;
+}
+.card-16{
+    width: 20%;
+    height: 50px;
+    margin-left: 100px;
+    border-radius: 15px;
+    background-color: #2A524C;
+    box-shadow: 4px 4px 10px rgb(88, 87, 87);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    font-size: 16px;
+}
+.card-17{
+    width: 20%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    font-size: 16px;
+    margin-left: 100px;
+    color: white;
+    border-radius: 15px;
+    background-color: #2A524C;
+    box-shadow: 4px 4px 10px  rgb(88, 87, 87);
+}
+
+.card-text-dedline-2{
+    width: 80%;
+    height: 60px;
+    display: flex;
+    margin-left: 250px;
+}
+
+
+.hero-text {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.main-text {
+  font-size: 80px;
+  font-weight: 800;
+  color: #2d5c4f;
+  margin: 0;
+  line-height: 1.1;
+}
+.outline-text {
+  font-size: 80px;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.1;
+  color: transparent;
+  -webkit-text-stroke: 2px #2d5c4f;
+}
+
+.outline-text:hover {
+  color: #2d5c4f;
+  transition: 0.3s;
+}
+
+
+.logolar{
+    width: 100%;
+    height: 300px;
+}
+
+.logo-text{
+    width: 85%;
+    height: 20%;
+    display: flex;
+    font-size: 25px;
+
+}
+.logo-h1{
+    color: #2A524C;
+}
+.logo-h2{
+    color: #f1b605;
+    margin-left: 15px;
+}
+.logo-5talik{
+    width: 85%;
+    height: 30%;
+    font-size: 70px;
+    margin-left: 111px;
+    display: flex;
+    margin-top: 25px;
+    justify-content: space-evenly;
+}
+.logo-2-5talik{
+    width: 85%;
+    height: 30%;
+    font-size: 70px;
+    margin-left: 111px;
+    display: flex;
+    margin-top: 25px;
+    justify-content: space-between;
+}
+
+.container-4{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+}
+
+.img-lar{
+    width: 85%;
+    height: 100%;
+}
+.img-tepa{
+    width: 100%;
+    height: 48%;
+    display: flex;
+    justify-content: space-between;
+}
+.img-1{
+    width: 20%;
+    height: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid rgb(182, 180, 180);
+    transition: 0.3s;
+}
+.img-1:hover{
+    margin-top: 10px;
+    box-shadow: 10px 10px 20px rgb(97, 96, 96);
+}
+
+
+img{
+    width: 100%;
+    height: 100%;
+    
+}
+
+.text-client{
+    width: 100;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.client-h1{
+    color: #2A524C;
+}
+
+.client-h2{
+    color:#f1b605;
+    margin-left: 10px;
+}
+
+.jemis-jpg{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.jpg-taraf{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.us-taraf{
+    width: 30%;
+    height: 100%;
+    
+}
+
+.jpg-1{
+    width: 23%;
+    height: 60%;
+    margin-top: 150px;
+    border-radius: 8px 8px 0 0 ;
+}
+
+.jpg-2{
+    width: 23%;
+    height: 60%;
+    margin-top: 150px;
+    border-radius: 8px 8px 0 0 ;
+}
+.jpg-3{
+    width: 25%;
+    height: 90%;
+    margin-top: 30px;
+    border-radius: 8px 8px 0 0 ;
+}
+
+.us-h1{
+    color: #2A524C;
+    margin-top: 130px;
+}
+.us-h2{
+    color: #f1b605;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.us-p{
+    color: #2A524C;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.main-text-2 {
+  font-size: 60px;
+  font-weight: 800;
+  color: #2d5c4f;
+  margin: 0;
+  line-height: 1.1;
+}
+.outline-text-2 {
+  font-size: 70px;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.1;
+  color: transparent;
+  -webkit-text-stroke: 2px #2d5c4f;
+}
+
+.outline-text-2:hover {
+  color: #2d5c4f;
+  transition: 0.3s;
+}
+
+.team-h1{
+    color:#f1b605;
+}
+
+.team-h2{
+    color:#2A524C;
+    margin-left: 10px;
+}
+
+.team-jpg{
+    width: 63%;
+    height: 500px;
+    margin-left: 250px;
+}
+
+.contact {
+    width: 600px;
+    margin: 80px auto;
+}
+
+.contact h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.contact h2 span {
+    color: #f4b400; 
+}
+
+.options {
+    margin-bottom: 20px;
+}
+
+.options label {
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+    outline: none;
+    background: transparent;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row input {
+    width: 300px;
+}
+
+textarea {
+    height: 80px;
+    resize: none;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    border: 1px solid #f4b400;
+    background: transparent;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f4b400;
+    color: white;
+}
+
+.file {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.us-more{
+    width: 85%;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+    margin-left: 111px;
+}
+.telefon{
+    width: 60%;
+    height: 100%;
+    border: 1px solid rgb(155, 152, 152) ;
+    border-radius: 15px;
+}
+
+.xarita{
+    width: 38%;
+    height: 100%;
+    border: 1px solid rgb(155, 152, 152) ;
+}
+
+.xarita iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+footer{
+    width: 100%;
+    height: 80px;
+    background: #2A524C;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.foot-h1{
+    font-size: 35px;
+    color: white;
+}
+
+.foot-p{
+    color: white;
+    font-size: 20px;
+}
+
+.foot-p2{
+    color: white;
+    font-size: 20px;
+}
